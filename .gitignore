@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+dyfo/scripts/expert_server/error_logs/
+error_logs/
+
+dataset.zip
+
+dyfo/scripts/server_config.local.sh
+
+lang-segment-anything/
+playground/
+requirements_bak.txt
